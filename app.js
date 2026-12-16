@@ -11,3 +11,4 @@ mongoose.connect('mongodb://127.0.0.1:27017/AuthDB')
 app.use('/auth', require('./routes/auth'));
 
 app.listen(3000, () => console.log('Server running on port 3000'));
+module.exports=app;
